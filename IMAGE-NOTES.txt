@@ -1,0 +1,35 @@
+Hawkes commercial sector image notes
+
+The eight new sector images were produced with the built-in image generation
+tool as representative sector imagery, in a consistent natural architectural
+photography style. Each is saved in assets/images/sector-[name].webp.
+
+The shared brief called for landscape 3:2 British commercial settings, balanced
+daylight and warm practical lighting, muted materials, soft shadows and realistic
+engineering details. It excluded teal effects, blueprints, wireframes, CGI gloss,
+collages, advertising, logos and watermarks.
+
+food
+a real British restaurant dining room, a view into a stainless-steel commercial kitchen through a service opening, warm timber tables, recessed and pendant lighting, clear recognition of food and hospitality premises
+
+education
+a real British secondary school classroom with rows of desks and chairs, a whiteboard at the front, large windows and practical ceiling lights, clearly a school, no pupils or people
+
+office
+a real contemporary British commercial office with desks, monitor screens, a glass meeting room, practical cable containment and ceiling lighting, views of trees outside, professional ordinary workplace
+
+health
+a real British hospital outpatient corridor opening onto a clinical reception and waiting area, hospital seating, pale walls, functional ceiling lights and ordinary medical-room doors, a clear healthcare setting, no patients or identifiable signage
+
+aviation
+a real modern airport departure lounge with seating rows and a large glazed wall looking onto an aircraft at its gate, passenger boarding bridge and apron visible, clearly and unmistakably an airport, no visible airline brand or legible signage, no people
+
+industrial
+a real logistics warehouse interior with tall pallet racks, packaged stock, a wide clear aisle and practical high-bay lights with daylight entering from high windows, credible industrial scale and engineering detail, no people
+
+data
+a real data centre aisle with two rows of closed black server rack doors, a raised floor, structured overhead containment and subtle equipment status lights, well-lit and physically believable engineering details, no dramatic sci-fi effects
+
+retail
+a real British retail shop interior with product display shelves and rails, a clear sales counter, warm practical track lights and a glazed shopfront, obvious commercial retail space, no branding or readable advertising, no people
+

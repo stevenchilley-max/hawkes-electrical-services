@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB" id="top">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Request a free quotation from Hawkes Electrical Services. Call 01525 887128 or email info@hawkeselectrical.com.">
+    <meta name="theme-color" content="#12261d">
+    <meta property="og:title" content="Contact Hawkes | Hawkes Electrical Services">
+    <meta property="og:description" content="Request a free quotation from Hawkes Electrical Services. Call 01525 887128 or email info@hawkeselectrical.com.">
+    <meta property="og:type" content="website">
+    <title>Contact Hawkes | Hawkes Electrical Services</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <!-- Shared navigation -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-header>
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Hawkes Electrical Services home">
+          <img src="assets/images/hawkes-logo-light.webp" alt="Hawkes Electrical Services" class="" loading="eager" decoding="async">
+        </a>
+        <button class="menu-toggle" data-menu-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="domestic.html">Domestic</a>
+          <a href="commercial.html">Commercial</a>
+          <a href="who-we-are.html">Who we are</a>
+          <a class="nav-quote" href="contact.html" aria-current="page">Request a quote</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <!-- #region PAGE HERO — opening heading -->
+      <section class="page-hero">
+        <div class="hero-art">
+          <img src="assets/images/architecture-scene.webp" alt="Illustrative electrical and architectural setting" class="" loading="eager" decoding="async">
+        </div>
+        <div class="hero-shade"></div>
+        <div class="wrap">
+          <p class="eyebrow">Contact</p>
+          <h1>Tell us about<br>
+            <em>the work.</em>
+          </h1>
+        </div>
+      </section>
+      <!-- #endregion PAGE HERO -->
+      <!-- #region CONTACT INTRODUCTION -->
+      <section class="section contact-intro">
+        <div class="wrap">
+          <p class="lead-copy wide-copy">
+            Quotations are free. For small jobs a description and a photograph is usually enough;
+            for anything larger we will arrange to come and look.
+          </p>
+        </div>
+      </section>
+      <!-- #endregion CONTACT INTRODUCTION -->
+      <!-- #region ENQUIRY FORM AND REGISTERED OFFICE DETAILS -->
+      <section class="section contact-section">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="eyebrow">Request a quote</p>
+            <h2>What are<br>
+              <em>you planning?</em>
+            </h2>
+            <!-- This form validates locally and prepares an email draft. No false sent state. -->
+            <form class="enquiry-form" data-enquiry-form novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" autocomplete="name" required aria-describedby="error-name">
+                  <span class="field-error" id="error-name"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Telephone <span>(optional)</span>
+                  </label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="error-phone">
+                  <span class="field-error" id="error-phone"></span>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="error-email">
+                  <span class="field-error" id="error-email"></span>
+                </div>
+                <div class="field">
+                  <label for="postcode">Postcode</label>
+                  <input id="postcode" name="postcode" autocomplete="postal-code" required aria-describedby="error-postcode">
+                  <span class="field-error" id="error-postcode"></span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="type">Type of work</label>
+                <span class="select-wrap">
+                  <select id="type" name="type">
+                    <option>Domestic</option>
+                    <option>Landlord EICR</option>
+                    <option>EV charger</option>
+                    <option>Commercial installation</option>
+                    <option>Inspection and testing</option>
+                    <option>Emergency lighting</option>
+                    <option>Something else</option>
+                  </select>
+                </span>
+              </div>
+              <div class="field">
+                <label for="detail">What needs doing?</label>
+                <textarea id="detail" name="detail" rows="5" required minlength="10" placeholder="For example: consumer unit looks original, two circuits tripping, three bedroom semi, and we are selling in the spring." aria-describedby="error-detail"></textarea>
+                <span class="field-error" id="error-detail"></span>
+              </div>
+              <input type="hidden" name="service" id="selected-service">
+              <div class="form-actions">
+                <button class="button button-dark" type="submit">Prepare enquiry</button>
+              <div class="draft-result" data-draft-result hidden aria-live="polite">
+                <h3>Your enquiry is ready to review.</h3>
+                <p>Open the draft in your email app, check the details and send it to Hawkes.</p>
+                <a class="button button-dark" data-draft-link href="mailto:info@hawkeselectrical.com">Open email draft</a>
+                <button class="text-button" data-copy-enquiry type="button">Copy enquiry text</button>
+                <p class="copy-status" data-copy-status aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+          <aside class="contact-sidebar">
+            <div class="contact-info">
+              <p class="eyebrow">Speak to us</p>
+              <dl>
+                <div>
+                  <dt>Telephone</dt>
+                  <dd>
+                    <a class="contact-phone" href="tel:01525887128">01525 887128</a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:info@hawkeselectrical.com">info@hawkeselectrical.com</a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Hours</dt>
+                  <dd>Monday to Friday, 8am to 5pm</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="contact-info">
+              <p class="eyebrow">Registered office</p>
+              <p>Enterprise House, Wrest Park, Silsoe, Bedfordshire, MK45 4HS</p>
+            </div>
+            <div class="contact-info">
+              <p class="eyebrow">Coverage</p>
+              <p>
+                Bedfordshire, Hertfordshire and Buckinghamshire, and the surrounding area by
+                arrangement.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <!-- #endregion ENQUIRY FORM AND REGISTERED OFFICE DETAILS -->
+    </main>
+    <!-- Footer: contact and company information -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img src="assets/images/hawkes-logo-light.webp" alt="Hawkes Electrical Services" class="" loading="lazy" decoding="async">
+            </a>
+            <p>
+              Electrical installation, testing and maintenance across Bedfordshire, Hertfordshire
+              and Buckinghamshire.
+            </p>
+          </div>
+          <div>
+            <h2>Explore</h2>
+            <ul>
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="domestic.html">Domestic</a>
+              </li>
+              <li>
+                <a href="commercial.html">Commercial</a>
+              </li>
+              <li>
+                <a href="who-we-are.html">Who we are</a>
+              </li>
+              <li>
+                <a href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h2>Speak to us</h2>
+            <a href="tel:01525887128">01525 887128</a>
+            <a href="mailto:info@hawkeselectrical.com">info@hawkeselectrical.com</a>
+            <p>Monday to Friday<br>8am to 5pm</p>
+          </div>
+          <div>
+            <h2>Registered office</h2>
+            <p>Enterprise House, Wrest Park<br>Silsoe, Bedfordshire<br>MK45 4HS</p>
+          </div>
+        </div>
+        <div class="footer-legal">
+          <p>© <span data-year>2026</span> Hawkes Electrical Services Ltd. Registered in England and Wales, Company number 11764875. Registered office: Enterprise House, Wrest Park, Silsoe, Bedfordshire, MK45 4HS. VAT registration 312 9911 10. NICEIC Approved Contractor 615720. ECA member. TrustMark registered.</p>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
